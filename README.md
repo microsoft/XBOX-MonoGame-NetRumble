@@ -5,6 +5,7 @@
   </picture>
 </p>
 
+[![Latest release][badge-release]][link-release]
 [![License: MIT][badge-license]][link-license]
 [![MonoGame 3.8.5][badge-monogame]][link-monogame]
 [![XBOX Series X|S][badge-console]][link-console]
@@ -184,6 +185,8 @@ Use of Microsoft trademarks or logos in modified versions of this project must n
 confusion or imply Microsoft sponsorship. Any use of third-party trademarks or logos is
 subject to those third-party's policies.
 
+[badge-release]: https://img.shields.io/github/v/release/microsoft/XBOX-MonoGame-NetRumble?label=release&color=107C10
+[link-release]: https://github.com/microsoft/XBOX-MonoGame-NetRumble/releases
 [badge-license]: https://img.shields.io/badge/license-MIT-107C10
 [link-license]: LICENSE
 [badge-monogame]: https://img.shields.io/badge/MonoGame-3.8.5-E73C00
